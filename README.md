@@ -10,8 +10,6 @@ Chronically online, sleeping is my dream.
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=only4ngel&theme=gotham&hide_border=false&include_all_commits=true&count_private=false)<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=only4ngel&limit=5&theme=great-gatsby&combine_all_yearly_contributions=true)
