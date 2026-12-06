@@ -18,7 +18,3 @@ Chronically online, sleeping is my dream.
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=only4ngel&limit=5&theme=great-gatsby&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=only4ngel&icon=5&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
